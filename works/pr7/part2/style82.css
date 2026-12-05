@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+.content, .site-header, .top-menu, .bottom-menu {
+    width: 60%;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+.site-header {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    height: 50px;
+    width: auto;
+    max-width: 100px;
+    object-fit: contain;
+    margin-right: 15px;
+}
+
+.site-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #222;
+}
+
+.top-menu {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+}
+
+.top-menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.top-menu a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+}
+
+.top-menu a:hover {
+    color: #000;
+}
+
+.content {
+    padding: 30px;
+}
+
+.info {
+    border: 1px solid #999;
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: #fff;
+}
+
+.info h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.info p {
+    text-align: justify;
+    font-size: 15px;
+}
+
+.float-img {
+    float: left;
+    margin: 5px 20px 10px 0;
+    width: 220px;
+    height: auto;
+    border: 1px solid #ddd;
+}
+
+.more-link {
+    display: block;
+    text-align: right;
+    color: blue;
+    text-decoration: underline;
+    font-size: 14px;
+    margin-top: 10px;
+    clear: both;
+}
+
+.bottom-menu {
+    background-color: #f8f9fa;
+    border-top: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.bottom-menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.bottom-menu a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+}

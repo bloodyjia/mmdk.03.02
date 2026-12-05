@@ -1,0 +1,94 @@
+.text-color {
+    color: #c02b76;
+}
+
+.text-font {
+    font-family: Georgia, serif;
+}
+
+.text-size {
+    font-size: 20px;
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+.text-italic {
+    font-style: italic;
+}
+
+.text-align {
+    text-align: right;
+}
+
+.text-decoration {
+    text-decoration: underline;
+}
+
+.text-transform {
+    text-transform: uppercase;
+}
+
+.text-indent {
+    text-indent: 40px;
+}
+
+.text-lineheight {
+    line-height: 2.2;
+}
+
+.text-letterspacing {
+    letter-spacing: 3px;
+}
+
+.text-wordspacing {
+    word-spacing: 12px;
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.text-variant {
+    font-variant: small-caps;
+}
+
+.text-whitespace {
+    white-space: pre-wrap;
+}
+
+.text-wordbreak {
+    word-break: break-all;
+    max-width: 300px;
+    border: 1px dashed #999;
+}
+
+.text-overflow {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 250px;
+    border: 1px solid #999;
+}
+
+.text-direction {
+    direction: rtl;
+    unicode-bidi: embed;
+}
+
+.text-deccolor {
+    text-decoration: underline;
+    text-decoration-color: #e67e22;
+    text-decoration-thickness: 3px;
+}
+
+.text-decoration {
+    text-decoration: line-through;
+    text-decoration-color: #4b0967;
+}
+
+.text-fontshorthand {
+    font: italic bold 18px/1.8 "Courier New", monospace;
+    color: #16a085;
+}
