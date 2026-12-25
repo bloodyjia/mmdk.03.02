@@ -1,0 +1,36 @@
+fieldset {
+    width: 480px;
+    background-color: #f6efe9;
+    border: 1.5px solid #8eb8b8;
+    border-radius: 6px;
+    padding: 15px 20px;
+    font-family: "Times New Roman", serif;
+}
+
+legend {
+    color: #5b9aa0;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+label {
+    width: 180px;
+    color: #8c4a27;
+    font-size: 15px;
+}
+
+input {
+    width: 220px;
+    height: 22px;
+    border: 1px solid #b5b5b5;
+    background-color: #ffffff;
+    padding: 2px 5px;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Анкета — Лекция 4</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        fieldset { max-width: 450px; padding: 15px; }
+        p { margin: 10px 0; }
+    </style>
+</head>
+<body>
+    </fieldset>
+        <form method="post" action="">
+
+        <legend>Анкета посетителя</legend>
+
+        <input type="hidden" name="secret" value="site_form">
+
+        <p><label for="name">Имя:</label> <input id="name" name="name" type="text" maxlength="20" placeholder="Введите имя"></p>
+        <p><label for="pass">Пароль:</label> <input id="pass" name="pass" type="password"></p>
+        <p><label for="mail">Email:</label> <input id="mail" name="mail" type="email"></p>
+        <p><label for="date">Дата визита:</label> <input id="date" name="date" type="date"></p>
+        <p><label for="age">Возраст:</label> <input id="age" name="age" type="number" value="18"></p>
+
+         <p>
+            Пол:
+            <label><input name="gender" type="radio" value="f" checked> Женский</label>
+            <label><input name="gender" type="radio" value="m"> Мужской</label>
+        </p>
+
+        <p>
+            Интересы:
+            <label><input name="hobby" type="checkbox" value="design" checked> Дизайн</label>
+            <label><input name="hobby" type="checkbox" value="code"> Вёрстка</label>
+            <label><input name="hobby" type="checkbox" value="photo"> Фото</label>
+        </p>
+
+        <p>
+            <label for="color">Любимый цвет:</label>
+            <select id="color" name="color">
+                <optgroup label="Цвет">
+                    <option value="c1">Белый</option>
+                    <option value="c2" selected>Черный</option>
+                </optgroup>
+                <optgroup label="Тон">
+                    <option value="s1">Светлый</option>
+                    <option value="s2">Тёмный</option>
+                </optgroup>
+            </select>
+        </p>
+
+        <p><label for="file">Файл:</label> <input id="file" name="my_file" type="file"></p>
+
+        <p>
+            <label for="comments">Комментарий:</label><br>
+            <textarea id="comments" name="comments" cols="35" rows="3" placeholder="Напишите что-нибудь..."></textarea>
+        </p>
+
+        <p>
+            <button type="submit">Отправить</button>
+            <input type="reset" value="Очистить форму">
+        </p>
+    </fieldset>
+    </form>
+</body>
+</html>

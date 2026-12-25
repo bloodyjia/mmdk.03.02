@@ -1,0 +1,230 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h3 {
+    margin: 30px 0 10px;
+}
+
+.menu1 {
+    list-style: none;
+    padding: 0;
+    width: 220px;
+}
+.menu1 li {
+    margin-bottom: 5px;
+}
+.menu1 a {
+    display: block;
+    padding: 10px 15px;
+    border: 1px solid blue;
+    color: blue;
+    text-decoration: none;
+}
+.menu1 a:hover {
+    font-weight: bold;
+}
+
+.menu2 {
+    list-style: none;
+    padding: 0;
+    width: 220px;
+}
+.menu2 li {
+    margin-bottom: 5px;
+}
+.menu2 a {
+    display: block;
+    padding: 10px 15px;
+    background-color: #3a3a3a;
+    border: 1px solid #3a3a3a;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.menu2 a:hover {
+    background-color: white;
+    color: black;
+}
+
+.menu3 {
+    list-style: none;
+    padding: 0;
+    overflow: hidden;
+}
+.menu3 li {
+    float: left;
+    margin-right: 5px;
+}
+.menu3 a {
+    display: block;
+    padding: 8px 12px;
+    border: 1px solid blue;
+    color: blue;
+    text-decoration: none;
+}
+.menu3 a:hover {
+    color: red;
+}
+.menu4 {
+    list-style: none;
+    padding: 0;
+}
+.menu4 li {
+    display: inline-block;
+    margin-right: 4px;
+}
+.menu4 a {
+    display: block;
+    padding: 8px 12px;
+    border: 1px solid blue;
+    color: blue;
+    text-decoration: none;
+}
+.menu4 a:hover {
+    background-color: #3a3a3a;
+    border-color: #3a3a3a;
+    color: white;
+}
+
+.menu5 {
+    list-style: none;
+    padding: 0 15px;
+    background-color: #ff9900;
+    overflow: hidden;
+}
+.menu5 li {
+    float: left;
+}
+.menu5 a {
+    display: block;
+    padding: 15px 18px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+.menu5 a:hover {
+    background-color: #e62e00;
+}
+
+.cards6 {
+    list-style: none;
+    padding: 0;
+    font-family: "Times New Roman", serif;
+    font-size: 20px;
+}
+.cards6 li {
+    margin-bottom: 10px;
+}
+.cards6 li::before {
+    display: inline-block;
+    width: 25px;
+}
+.cards6 .spades::before {
+    content: "\2660";
+    color: black;
+}
+.cards6 .clubs::before {
+    content: "\2663";
+    color: black;
+}
+.cards6 .diamonds::before {
+    content: "\2666";
+    color: red;
+}
+.cards6 .hearts::before {
+    content: "\2665";
+    color: red;
+}
+
+.menu6 {
+    list-style: none;
+    padding: 0;
+    width: 220px;
+}
+.menu6 li {
+    margin-bottom: 5px;
+}
+.menu6 a {
+    display: block;
+    padding: 10px 15px;
+    background-color: #0077e6;
+    border: 1px solid #0077e6;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.menu6 a:hover {
+    background-color: white;
+    color: #0077e6;
+}
+.menu6 a:hover::after {
+    content: "✈";
+    float: right;
+    font-size: 18px;
+    line-height: 1;
+}
+.menu7 {
+    list-style: none;
+    padding: 0;
+}
+.menu7 li {
+    display: inline-block;
+    margin-right: 20px;
+    text-align: center;
+}
+.menu7 a {
+    display: block;
+    color: #999999;
+    text-decoration: none;
+    font-family: "Times New Roman", serif;
+    font-size: 15px;
+}
+.menu7 a::before {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 36px;
+    margin: 0 auto 6px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.menu7 .plane1 a::before { background-image: url("Img/plane.png"); }
+.menu7 .plane2 a::before { background-image: url("Img/plane2.png"); }
+.menu7 .train a::before  { background-image: url("Img/2.png"); }
+.menu7 .hotel a::before  { background-image: url("Img/3.png"); }
+.menu7 .tour a::before   { background-image: url("Img/thumb.png"); }
+
+.menu7 a:hover {
+    color: #0088ff;
+}
+
+.cal8 {
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+.cal8 th {
+    padding: 5px 6px;
+    border-bottom: 1px solid #000000;
+    font-weight: bold;
+}
+.cal8 td {
+    padding: 4px 6px;
+    color: #555555;
+}
+.cal8 .weekend {
+    color: #7a99c2;
+}
+.cal8 .today {
+    text-decoration: underline;
+    font-weight: bold;
+}
+.cal8 .holiday {
+    color: red;
+    font-weight: bold;
+}
+
