@@ -1,0 +1,242 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #222;
+}
+
+header {
+    background: #f2f2f2;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 5px #dbdbdb;
+}
+
+.logo {
+    width: 90px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+header h1 {
+    font-size: 23px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header ul li a {
+    display: block;
+    padding: 12px;
+    margin-left: 5px;
+    background: #72a82e;
+    color: white;
+    text-decoration: none;
+}
+
+header ul li a:hover {
+    background: #578323;
+}
+
+main {
+    padding: 25px 18px;
+    
+}
+
+main h2 {
+    margin-bottom: 25px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.products article {
+    width: 23.5%;
+    min-width: 250px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 3px #cccccc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.products article button {
+    margin-top: auto;
+}
+
+.products article .old-price {
+    height: 36px;
+}
+
+.products article .saving {
+    height: 45px;
+}
+
+.img {
+    width: 100%;
+    height: 220px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.product-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.category {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 9px 12px;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.sale {
+    background: #ed493e;
+}
+
+.low {
+    background: #54b9b1;
+}
+
+.gift {
+    background: #f5b52e;
+}
+
+.icons {
+    position: absolute;
+    top: 10px;
+    right: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    
+    left: auto;
+}
+
+.icons img {
+    width: 22px;
+    height: 22px;
+}
+
+.products h3 {
+    height: 55px;
+    font-size: 17px;
+    margin: 10px 0 15px;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.rating {
+    display: inline-block;
+    font-size: 0;
+}
+
+.rating span {
+    padding: 0;
+    font-size: 20px;
+    line-height: 1;
+    color: lightgrey
+}
+
+.rating span:before {
+    content: '★';
+}
+
+.rating span.active {
+    color: gold;
+}
+
+.available {
+    color: #619c42;
+}
+
+.unavailable {
+    color: #e4433c;
+}
+
+.old-price {
+    color: #888;
+    text-decoration: line-through;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.price {
+    font-size: 21px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.saving {
+    color: #888;
+    margin: 10px 0 25px;
+}
+
+.saving span {
+    background: #ffd13c;
+    color: #333;
+    padding: 4px;
+}
+
+button {
+    width: 75%;
+    padding: 15px;
+    border: none;
+    background: #72a82e;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #578323;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}

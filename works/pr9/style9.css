@@ -1,0 +1,117 @@
+.line li{
+    display: inline-block;
+    padding: 12px 14px;
+    text-align: center;
+    background-color: #ffd0de;
+    margin-right: 10px;
+}
+.line {
+    padding: 0;
+    margin: 0;
+}
+
+.links {
+        margin-top: 30px;
+}
+.links a{
+    display: block;
+    width: 200px;
+    background: blue;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+}
+
+.blocks {
+    margin-top: 30px;
+}
+.blocks div{
+    display: inline;
+    background: red;
+    color: black;
+    padding: 12px 14px;
+    margin-right: 10px;
+}
+.blocks .non {
+    display: none;
+}
+
+.links-markers {
+    margin-top: 30px;
+    background: rgb(24, 23, 23);
+    width: 150px;
+    padding: 12px 15px;
+
+}
+.links-markers a {
+    display: list-item;
+    color: white;
+    list-style: none;
+    margin-bottom: 16px;
+}
+
+.image {
+    content: url("../../img/weather-blizzard.jpg");
+    width: 65pxpx;
+    height: auto;
+    background-size: contain;
+    background-position: center;
+    border: 4px dashed #ff0000;
+}
+.post1 .image {
+    float: left;
+    margin-right: 15px;
+}
+.post2 .image {
+    float: right;
+    margin-left: 15px;
+}
+.post1, .post2 {
+    margin-top: 30px;
+    background-color: #930303;
+    color: white;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+.post1 h2, .post2 h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+
+.weather {
+    width: 600px;
+    height: 230px;
+    margin: 20px;
+}
+.day {
+    width: 33%;
+    height: 230px;
+    text-align: center;    
+}
+.first {
+    float: left;
+}
+.second {
+    float: left;
+}
+.third {
+    float: left;
+}
+.date {
+    background-color: rgb(119, 164, 247);
+    color: white;
+    font-size: 30px;
+    border: 1px solid white;
+    padding: 5px;
+}
+.picture {
+    height: 120px;
+    font-size: 55px;
+    padding-top: 15px;
+}
+.temperature{
+    font-size: 30px;
+}
